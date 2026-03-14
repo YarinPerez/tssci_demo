@@ -1,0 +1,11 @@
+Title: Jumping jacks and burpees
+Description: Taco Fleur from Cavemantraining demonstrates jumping jacks and burpees
+Author: Taco fleur (Wikimedia user: User:Taco_fleur)
+License: CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0)
+License URL: https://creativecommons.org/licenses/by-sa/4.0
+Original URL: https://upload.wikimedia.org/wikipedia/commons/5/57/Jumping_jacks_and_burpees.webm
+Wiki Page: https://commons.wikimedia.org/wiki/File:Jumping_jacks_and_burpees.webm
+Format: WebM (converted to MP4 with ffmpeg -c:v libx264 -crf 23 -preset fast)
+Resolution: 640x480
+Duration: 45.3 seconds
+Download date: 2026-03-14
